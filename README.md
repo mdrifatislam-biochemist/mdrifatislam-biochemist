@@ -45,4 +45,4 @@ I study biology at two levels: in the wet lab, where I spent two years running c
 
 ## 📫 Contact
 
-✉️ mdrifatislam@buhs.ac.bd
+[ORCID](https://orcid.org/0009-0006-3266-4938) · [LinkedIn](https://www.linkedin.com/in/md-rifat-islam-9b41a1182/) · ✉️ mdrifatislam@buhs.ac.bd
